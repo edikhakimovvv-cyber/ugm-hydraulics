@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты — UGM Hydraulics</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a class="logo" href="index.html"><span>UG</span> UGM Hydraulics</a>
+      <div class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="products.html">Оборудование</a>
+        <a href="services.html">Сервис</a>
+        <a class="active" href="contact.html">Контакты</a>
+      </div>
+      <button class="btn btn-primary mobile-menu" type="button">Меню</button>
+    </nav>
+  </header>
+
+  <div class="drawer">
+    <div class="drawer-panel">
+      <a href="index.html">Главная</a>
+      <a href="products.html">Оборудование</a>
+      <a href="services.html">Сервис</a>
+      <a href="contact.html">Контакты</a>
+      <button class="btn btn-primary" onclick="window.location='contact.html'">Свяжитесь с нами</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="badge">Контакты</p>
+        <h1>Расскажите о задаче</h1>
+        <p>Мы соберём данные о нагрузке, температуре и желаемом режиме работы, предложим конфигурацию и сроки поставки.</p>
+        <div class="stat-cards">
+          <div class="stat"><strong>6 инженеров</strong>Проектирование</div>
+          <div class="stat"><strong>3 склада</strong>Готовность к отгрузке</div>
+          <div class="stat"><strong>1 диспетчер</strong>Единая точка входа</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Оставьте заявку</h3>
+        <form class="contact-form">
+          <input class="input" type="text" name="name" placeholder="Ваше имя" required />
+          <input class="input" type="tel" name="phone" placeholder="Телефон" required />
+          <input class="input" type="text" name="service" placeholder="Услуга или оборудование" />
+          <textarea class="input" name="details" rows="3" placeholder="Параметры: давление, расход, температура"></textarea>
+          <button class="btn btn-primary" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Реквизиты</h2>
+      <p>Поставки по РФ и ЕАЭС.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Офис и склад</h3>
+        <p>Москва, Дмитровское шоссе, 98к3</p>
+        <p class="badge">Пн–Пт, 09:00–19:00</p>
+      </div>
+      <div class="card">
+        <h3>Контакты</h3>
+        <p>Тел.: +7 (495) 000-00-00</p>
+        <p>Email: info@ugm-hydraulics.ru</p>
+        <p>Диспетчер сервиса: +7 (985) 000-00-01</p>
+      </div>
+      <div class="card">
+        <h3>Работа с документацией</h3>
+        <p>Паспорта оборудования, 3D-модели и инструкции выдаём вместе с поставкой.</p>
+        <p class="highlight">Доступ к порталу клиентов.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">Свяжитесь с UGM Hydraulics — подберём решение под ваши условия.</footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
